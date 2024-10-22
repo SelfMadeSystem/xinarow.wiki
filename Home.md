@@ -66,7 +66,7 @@ A hexagonal board. Diagonal lines don't really exist on this board. Has 6 winnin
 
 A triangular board. Diagonal lines are quite peculiar on this board, as they can be in three different directions making a total of 12 winning directions. It may be unintuitive at first, but it's quite fun once you get the hang of it.
 
-![image](https://github.com/user-attachments/assets/7711de0e-3307-4c0f-8c2d-ee6a6dc81f30)
+![image](https://github.com/user-attachments/assets/fc96e451-4bed-4378-81ad-a7b129ea2b92)
 
 ![image](https://github.com/user-attachments/assets/0786374f-19f1-4d31-8e91-74165bf08d75)
 
